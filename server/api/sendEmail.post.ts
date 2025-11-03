@@ -51,7 +51,7 @@ export default defineEventHandler(async (event) => {
       subject: `🥳 ${eventName} үдэшлэгийн урилга хүлээн авлаа!`,
       html: `
         <div style="font-family: sans-serif; padding: 20px; background-color: #f7f7f7; color: #333;">
-          <h2 style="color: #9933cc;">Сайн уу, ${friendName}!</h2>
+          <h2 style="color: #9933cc;">Сайн уу, ${yourName}!</h2>
           <p style="font-size: 16px;">
             ${yourName} танд **${eventName}** төрсөн өдрийн үдэшлэгийн урилга илгээлээ 🎉.
           </p>
